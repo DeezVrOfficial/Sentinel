@@ -1,4 +1,4 @@
-# [Sentinel](https://deez.uk/sentinel)
+# [Sentinel](https://deez.uk/Sentinel)
 
 <img src="https://files.deez.uk/Sentinel.png">
 
