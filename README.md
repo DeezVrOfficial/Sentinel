@@ -1,7 +1,8 @@
 # [Sentinel](https://deez.uk/Sentinel)
 
-<img src="https://files.deez.uk/Sentinel.png">
+![Sentinel Logo](https://files.deez.uk/Sentinel/Sentinel.png)
 
-For More Information, click the word 'Sentinel' above.
+For more information, click **Sentinel** above.
 
-© 2026 Sentinel Client. Free. Not affiliated with Another Axiom or Gorilla Tag. Gorilla Tag and related trademarks belong to their respective owners.
+---
+*© 2026 Sentinel Client. Free. Not affiliated with Another Axiom or Gorilla Tag. Gorilla Tag and related trademarks belong to their respective owners.*
